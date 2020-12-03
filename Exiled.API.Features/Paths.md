@@ -29,4 +29,4 @@ public static class Paths
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

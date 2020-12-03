@@ -36,4 +36,4 @@ public abstract class Plugin<TConfig>
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

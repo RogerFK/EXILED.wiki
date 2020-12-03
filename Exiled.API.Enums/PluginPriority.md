@@ -26,4 +26,4 @@ public enum PluginPriority
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

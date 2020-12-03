@@ -17,4 +17,4 @@ public static class DoorTypeExtension
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

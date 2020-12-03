@@ -16,4 +16,4 @@ public interface IConfig
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

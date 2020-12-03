@@ -21,4 +21,4 @@ public enum AuthenticationType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

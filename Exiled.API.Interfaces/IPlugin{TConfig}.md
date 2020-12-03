@@ -35,4 +35,4 @@ public interface IPlugin<TConfig>
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

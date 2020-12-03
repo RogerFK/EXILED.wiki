@@ -37,4 +37,4 @@ public class Room
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

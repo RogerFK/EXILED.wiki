@@ -28,4 +28,4 @@ public static class Round
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

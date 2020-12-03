@@ -19,4 +19,4 @@ public enum GrenadeType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

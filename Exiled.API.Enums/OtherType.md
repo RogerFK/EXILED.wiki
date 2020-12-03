@@ -21,4 +21,4 @@ public enum OtherType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

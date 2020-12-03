@@ -17,4 +17,4 @@ public static class Reflection
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

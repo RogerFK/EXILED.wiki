@@ -22,4 +22,4 @@ public static class String
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

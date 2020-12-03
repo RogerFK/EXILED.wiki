@@ -65,4 +65,4 @@ public enum RoomType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

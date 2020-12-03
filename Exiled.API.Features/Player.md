@@ -148,4 +148,4 @@ public class Player
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

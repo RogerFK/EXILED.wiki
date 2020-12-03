@@ -19,4 +19,4 @@ public struct Badge
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

@@ -21,4 +21,4 @@ public static class Log
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

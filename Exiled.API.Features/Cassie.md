@@ -24,4 +24,4 @@ public static class Cassie
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

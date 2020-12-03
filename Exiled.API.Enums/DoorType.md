@@ -56,4 +56,4 @@ public enum DoorType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

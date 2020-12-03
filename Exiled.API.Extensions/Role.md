@@ -19,4 +19,4 @@ public static class Role
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

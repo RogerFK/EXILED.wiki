@@ -22,4 +22,4 @@ public static class Server
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

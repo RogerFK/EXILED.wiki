@@ -33,4 +33,4 @@ public static class Item
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

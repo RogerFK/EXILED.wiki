@@ -32,4 +32,4 @@ public static class Respawn
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

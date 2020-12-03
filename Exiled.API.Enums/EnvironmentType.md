@@ -20,4 +20,4 @@ public enum EnvironmentType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

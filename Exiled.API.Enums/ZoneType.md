@@ -21,4 +21,4 @@ public enum ZoneType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

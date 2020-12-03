@@ -19,4 +19,4 @@ public class Broadcast
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

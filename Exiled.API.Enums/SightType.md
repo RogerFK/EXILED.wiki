@@ -23,4 +23,4 @@ public enum SightType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

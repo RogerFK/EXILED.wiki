@@ -23,4 +23,4 @@ public enum ElevatorType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

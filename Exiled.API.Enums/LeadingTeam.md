@@ -20,4 +20,4 @@ public enum LeadingTeam
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

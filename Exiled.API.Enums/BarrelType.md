@@ -22,4 +22,4 @@ public enum BarrelType
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)

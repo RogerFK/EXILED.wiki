@@ -35,4 +35,4 @@ public static class Warhead
 
 ---
 
-[`< Back`](../)
+[`< Back`](../wiki)
