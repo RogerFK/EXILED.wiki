@@ -19,4 +19,4 @@ public enum AmmoType
 
 ---
 
-[`< Back`](../)
+[`< Back`](..)
